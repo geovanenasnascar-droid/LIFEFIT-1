@@ -1,0 +1,5 @@
+{
+  "name": "LIFEFIT",
+  "description": "A personalized AI-powered diet and workout planner using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
